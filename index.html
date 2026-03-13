@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS POO</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="./index.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p>Bonjour <strong id="nameF"></strong></p>
+      </header>
+      <h1>handle bank acount</h1>
+
+      <div class="bankIntro">
+        <div class="Intro">
+          <p>Bienvenue sur le portail de gestion de votre argent.</p>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magnam
+            laborum ducimus maxime sapiente molestias, ex aut. Architecto odio
+            aperiam eligendi.
+          </p>
+        </div>
+        <figure></figure>
+      </div>
+      <section class="bankInfo">
+        <h2>Infos sur le compte</h2>
+        <hr />
+        <h4>Nom : <span id="nameBank"></span></h4>
+        <h4>Numéro de compte : <span id="accountNum"></span></h4>
+        <h4>Solde : <span id="bankSold"></span></h4>
+        <ul>
+          <li><button id="addBtn">Ajouter des fonds</button></li>
+          <li><button id="withdrawBtn">Retirer des fonds</button></li>
+          <li><button id="loanBtn">Demander un prêt</button></li>
+        </ul>
+      </section>
+      <section id="content">
+        <!-- <div class="card">
+          <form action="">
+            <label for="amount">Entrer le montant :</label>
+            <input type="text" id="amount" />
+            <input type="submit" value="Ajouter" />
+          </form>
+        </div> -->
+      </section>
+    </main>
+  </body>
+</html>
